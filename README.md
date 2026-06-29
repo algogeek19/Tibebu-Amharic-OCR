@@ -1,4 +1,4 @@
-# TIBEBU — ትበቡ
+# TIBEBU — ጥበቡ
 
 > **Native Amharic OCR — Extract, read, and translate Ethiopic text from images.**
 
@@ -76,6 +76,3 @@ npm run preview
 
 Most OCR tools treat Amharic as an afterthought. TIBEBU was built from the ground up for the Ge'ez script — designed by Ethiopians, for the Ethiopian language. The name *Tibebu* (ትበቡ) reflects excellence and distinction.
 
-## License
-
-MIT
